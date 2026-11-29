@@ -1,46 +1,25 @@
-## Hi there 👋 I'm Keanu
+### Hi, I'm Keanu
 
-I'm an **Engineer** passionate about building reliable, scalable, and developer-friendly systems — from **microservices** to **serverless architectures**, from **infra automation** to **real-time apps**.
+**Free software, carefully made, and shared in the open.**
 
-I love designing systems that bridge **product velocity** and **infrastructure reliability**, with a strong focus on **DX, observability, security, and clean architecture**.
+Right now I build open-source tools for **Cloudflare Workers** and **Hono**, and **native Apple apps** that run on them. I write about how they work, and I'm learning SwiftUI in public along the way.
 
----
+Software engineer in Warsaw. Everything here is MIT and free.
 
-## 🚀 What I work on
+#### Shipped
+- **[a9s](https://github.com/keanuharrell/a9s)**: a terminal UI for your AWS resources, like k9s but for AWS. `brew install keanuharrell/a9s/a9s`
 
-* **Backend development** using **TypeScript/Node.js**, **.NET**, **Hono**, **tRPC**, and **event-driven patterns**
-* **Cloud architecture** (AWS) with SST, Lambda, DynamoDB, EventBridge, IoT Core, RDS/Postgres
-* **CI/CD & DevOps** — GitHub Actions, IaC, Terraform, Helm, Kubernetes, GitOps (ArgoCD)
-* **Real-time systems** using WebSockets, MQTT, SST Realtime, and scalable pub/sub
-* **Product-first engineering**: metrics, observability, API quality, and developer experience
+#### Shipping next
+- **Cloudflare Access middleware for Hono**: verify Access JWTs in one line
+- **Remote MCP server template for Workers**: OAuth + Access, one-click deploy
+- **apns-worker**: Apple push notifications and Live Activities from a Cloudflare Worker, with a SwiftUI sample app
+- **mcp-eval**: tests and agent-usability evals for MCP servers
 
----
+#### Contributing to
+<!-- add PRs here as they land -->
+- [open-telemetry/opentelemetry-js](https://github.com/open-telemetry/opentelemetry-js) (in progress)
 
-## 🎤 Community
+#### Talks
+- WarsawJS #131: *How to Build Serious Infra Without Losing Your Sanity (feat. SST)* · [demo repo](https://github.com/keanuharrell/warsawjs)
 
-* **Speaker — WarsawJS #131**
-  *“How to Build Serious Infra Without Losing Your Sanity (feat. SST)”*
-  Live demo using SST Realtime, AWS IoT, and Next.js.
-
----
-
-## 🧰 Tech Stack
-
-**Languages:** TypeScript, C#, Go, Python, SQL
-**Backend:** Node.js, .NET Core, Hono, tRPC, Express
-**Cloud:** AWS (Lambda, IoT, EventBridge, DynamoDB, RDS, CloudFormation), SST
-**Data:** PostgreSQL, DynamoDB, Redis
-**DevOps:** GitHub Actions, Terraform, Docker, Kubernetes, Helm, ArgoCD
-**Observability:** OpenTelemetry, CloudWatch, Grafana
-
----
-
-## 📫 How to reach me
-
-* **LinkedIn:** [https://linkedin.com/in/keanuharrell](https://linkedin.com/in/keanuharrell)
-* **Website:** [https://keanuharrell.com](https://keanuharrell.com)
-* **Email:** [keanuharrell@icloud.com](mailto:keanuharrell@icloud.com)
-
----
-
-✨ *Always building, always learning — and always obsessed with making the cloud feel simple.*
+[keanuharrell.com](https://keanuharrell.com) · [LinkedIn](https://linkedin.com/in/keanuharrell)
